@@ -39,6 +39,14 @@ Each skill is one plain `SKILL.md` that calls only `gh` and `jq`, so it is not t
 
   Add `--skill issue-match` (or any other name) to take one skill; `--list` shows them without installing.
 
+- **Gemini CLI** (as an extension; the repo root carries `gemini-extension.json` and a `skills` link to this folder):
+
+  ```
+  gemini extensions install https://github.com/tonydzi/claude-skills
+  ```
+
+  Tested with Gemini CLI 0.55.1 on macOS: all six skills load. On Windows the `skills` link needs git with symlinks enabled.
+
 - **Any other agent** (Aider and so on): give it the `SKILL.md` you need as instructions or as a project rule.
 
 Our internal versions of these skills run in Claude Code and Codex; this public copy was install-tested only in Claude Code. If it breaks in another agent, open an issue.
