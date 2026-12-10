@@ -13,8 +13,12 @@
     },
     {
       "name": "github-growth",
-      "source": "./github-growth",
-      "description": "Grow on GitHub by being useful: pick the door before code, gate outbound PRs, answer inbound in 24h, share verified fixes into live threads, plus a 33-lane catalog"
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tonydzi/github-growth.git"
+      },
+      "description": "Grow on GitHub by being useful: pick the door before code, gate outbound PRs, answer inbound in 24h, share verified fixes into live threads, plus a 33-lane catalog",
+      "homepage": "https://github.com/tonydzi/github-growth"
     }
   ]
 }

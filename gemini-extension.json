@@ -1,5 +1,0 @@
-{
-  "name": "github-growth",
-  "version": "0.1.0",
-  "description": "Grow on GitHub by being useful, not loud: six gh-only agent skills (issue-match, outbound-gate, contrib-watch, reply-pr-reviewers, share-fix, answer-github-issues). Needs gh (logged in) and jq."
-}
